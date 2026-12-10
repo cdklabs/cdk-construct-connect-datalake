@@ -4806,10 +4806,10 @@ pretty-format@30.5.1, pretty-format@^30.0.0:
     "@jest/schemas" "30.5.0"
     ansi-styles "^5.2.0"
 
-projen@^0.105.24:
-  version "0.105.24"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.24.tgz#77fd5f86f442eb79da924efd5e6bbcc1f0d591e1"
-  integrity sha512-gFjPiT/2lWNp6zgViKv27NZnKSlwfJjnCADIJjQKY6zfbJ2NL7+ON8IRtYgHKF9ZW4zdR8H5whkTeC9T2MnTmw==
+projen@^0.105.15:
+  version "0.105.31"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.31.tgz#15804a7925d39e84a8c2afd0979562e896e72a23"
+  integrity sha512-I0FCgXIy9ea/14zpr+Jn5W7M5TVKzhrXQai4TJAoRV+LvG12AE8QY2IL7jKSwUJOWIAWJT7mO1prifk1c+AIAQ==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
@@ -4824,7 +4824,7 @@ projen@^0.105.24:
     parse-conflict-json "^4.0.0"
     properties-file "^5.0.7"
     semver "^7.8.6"
-    xmlbuilder2 "^4.0.3"
+    xmlbuilder2 "^4.1.0"
     yaml "^2.2.2"
     yargs "^17.7.3"
 
@@ -5790,7 +5790,7 @@ xml@^1.0.1:
   resolved "https://registry.yarnpkg.com/xml/-/xml-1.0.1.tgz#78ba72020029c5bc87b8a81a3cfcd74b4a2fc1e5"
   integrity sha512-huCv9IH9Tcf95zuYCsQraZtWnJvBtLVE0QHMOs8bWyZAFZNDcYjsPq1nEx8jKA9y+Beo9v+7OBPRisQTjinQMw==
 
-xmlbuilder2@^4.0.3:
+xmlbuilder2@^4.1.0:
   version "4.1.0"
   resolved "https://registry.yarnpkg.com/xmlbuilder2/-/xmlbuilder2-4.1.0.tgz#f7d4c37df3707682944cd8e43065eadcf969a1a9"
   integrity sha512-WnISm7eVpHIEssC9zcuY95mFCReeYARaT3Y0kvhyWaJXtTQzcQaOoCQeM4egqabkAPMWnxyCtiidMIaZubBLzQ==
